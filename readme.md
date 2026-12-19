@@ -1,0 +1,1 @@
+trying to build an automatic bot which  selects your photos from a dump of photos and makes "aesthetic" Instagram stories
